@@ -10,7 +10,7 @@
 
 ## Usage
 
-#### Setting
+### Setting
 <img width="283" height="164" alt="image" src="https://github.com/user-attachments/assets/468eb8f3-3a57-4b87-bfb3-423dafac16c0" />
 <br>
 <img width="333" height="309" alt="image" src="https://github.com/user-attachments/assets/b0b76fd5-be82-49c8-89d7-829bc392d927" />
@@ -18,7 +18,7 @@
 <br>
 <br>
 
-#### 사용
+### 사용
 지정된 키를 누른 상태로 대상의 포지션 이동 시 자동으로 적용됩니다.
 <br>
 
