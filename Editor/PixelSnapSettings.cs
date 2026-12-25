@@ -1,13 +1,13 @@
 using UnityEditor;
 using UnityEngine;
 
-namespace LLib.PixelSnapper
+namespace LLib.Pixel
 {
     [FilePath(
         "ProjectSettings/PixelSnapSettings.asset",
         FilePathAttribute.Location.ProjectFolder
     )]
-    internal class Settings : ScriptableSingleton<Settings>
+    internal class PixelSnapSettings : ScriptableSingleton<PixelSnapSettings>
     {
         public int PixelsPerUnit = 16;
         public KeyCode SnapKey = KeyCode.LeftShift;

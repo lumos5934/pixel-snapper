@@ -2,18 +2,18 @@ using System.Collections.Generic;
 using UnityEditor;
 using UnityEngine;
 
-namespace LLib.PixelSnapper
+namespace LLib.Pixel
 {
     [InitializeOnLoad]
-    internal static class Snapper
+    internal static class PixelSnapper
     {
         private static bool _isSnapKeyPressed;
 
         private static readonly Dictionary<int, Vector3> PreviousPositions = new();
 
-        private static Settings Settings => Settings.instance;
+        private static PixelSnapSettings PixelSnapSettings => PixelSnapSettings.instance;
 
-        static Snapper()
+        static PixelSnapper()
         {
             SceneView.duringSceneGui += OnSceneGUI;
             EditorApplication.update += OnEditorUpdate;
@@ -24,14 +24,14 @@ namespace LLib.PixelSnapper
             Event e = Event.current;
 
             if (e.type == EventType.KeyDown &&
-                e.keyCode == Settings.SnapKey)
+                e.keyCode == PixelSnapSettings.SnapKey)
             {
                 _isSnapKeyPressed = true;
                 e.Use();
             }
 
             if (e.type == EventType.KeyUp &&
-                e.keyCode == Settings.SnapKey)
+                e.keyCode == PixelSnapSettings.SnapKey)
             {
                 _isSnapKeyPressed = false;
                 PreviousPositions.Clear();
@@ -60,7 +60,7 @@ namespace LLib.PixelSnapper
         {
             float ppu = Mathf.Max(
                 0.0001f,
-                Settings.PixelsPerUnit
+                PixelSnapSettings.PixelsPerUnit
             );
 
             foreach (Transform target in Selection.transforms)

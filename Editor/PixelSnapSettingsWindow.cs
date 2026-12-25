@@ -2,9 +2,9 @@ using UnityEditor;
 using UnityEngine;
 using UnityEngine.UIElements;
 
-namespace LLib.PixelSnapper
+namespace LLib.Pixel
 {
-    public class Window : EditorWindow
+    public class PixelSnapSettingsWindow : EditorWindow
     {
         [SerializeField]
         private VisualTreeAsset m_VisualTreeAsset = default;
@@ -15,12 +15,12 @@ namespace LLib.PixelSnapper
 
         private bool _isWaitingForKey;
 
-        private static Settings Settings => Settings.instance;
+        private static PixelSnapSettings PixelSnapSettings => PixelSnapSettings.instance;
 
         [MenuItem("Tools/Pixel Snapper Settings")]
         public static void ShowExample()
         {
-            Window wnd = GetWindow<Window>();
+            PixelSnapSettingsWindow wnd = GetWindow<PixelSnapSettingsWindow>();
             wnd.titleContent = new GUIContent("Pixel Snapper Settings");
         }
 
@@ -40,7 +40,7 @@ namespace LLib.PixelSnapper
 
             // Initialize values
             _inputFieldPPU.SetValueWithoutNotify(
-                Mathf.RoundToInt(Settings.PixelsPerUnit)
+                Mathf.RoundToInt(PixelSnapSettings.PixelsPerUnit)
             );
 
             UpdateSnapKeyLabel();
@@ -48,8 +48,8 @@ namespace LLib.PixelSnapper
             // Register callbacks
             _inputFieldPPU.RegisterValueChangedCallback(evt =>
             {
-                Settings.PixelsPerUnit = Mathf.Max(1, evt.newValue);
-                Settings.Save();
+                PixelSnapSettings.PixelsPerUnit = Mathf.Max(1, evt.newValue);
+                PixelSnapSettings.Save();
             });
 
             _btnChange.clicked += StartWaitingForKey;
@@ -78,8 +78,8 @@ namespace LLib.PixelSnapper
             if (evt.keyCode == KeyCode.None)
                 return;
 
-            Settings.SnapKey = evt.keyCode;
-            Settings.Save();
+            PixelSnapSettings.SnapKey = evt.keyCode;
+            PixelSnapSettings.Save();
 
             _isWaitingForKey = false;
 
@@ -90,7 +90,7 @@ namespace LLib.PixelSnapper
 
         private void UpdateSnapKeyLabel()
         {
-            _txtState.text = $"{{ {FormatKey(Settings.SnapKey)} }}";
+            _txtState.text = $"{{ {FormatKey(PixelSnapSettings.SnapKey)} }}";
         }
 
         private static string FormatKey(KeyCode key)
