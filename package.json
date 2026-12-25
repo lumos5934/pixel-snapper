@@ -1,0 +1,11 @@
+{
+  "name": "com.llib.pixelsnapper",
+  "version": "1.0.0",
+  "displayName": "Pixel Snapper",
+  "unity": "2022.3",
+  "author": {
+    "name": "LUMOS",
+    "email": "lumos5934@gmail.com"
+  },
+  "description": "에디터에서 선택된 월드 오브젝트를 설정한 PPU 단위로 움직이는 기능입니다."
+}
