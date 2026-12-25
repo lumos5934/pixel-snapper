@@ -8,7 +8,7 @@
 <br>
 
 
-## 🔧Usage
+## Usage
 
 ### Setting
 <img width="283" height="164" alt="image" src="https://github.com/user-attachments/assets/468eb8f3-3a57-4b87-bfb3-423dafac16c0" />
