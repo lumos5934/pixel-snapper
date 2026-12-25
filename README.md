@@ -2,18 +2,13 @@
 
 에디터 환경에서 월드 오브젝트를 참조된 PPU 에 맞게 스냅되어 이동시키는 기능입니다.
 
-<br>
-
-[ Usage ](#usage)
 
 <br>
 <br>
 <br>
 
 
-## 🔧Usage
-
-<br>
+## Usage
 
 #### Setting
 <img width="283" height="164" alt="image" src="https://github.com/user-attachments/assets/468eb8f3-3a57-4b87-bfb3-423dafac16c0" />
