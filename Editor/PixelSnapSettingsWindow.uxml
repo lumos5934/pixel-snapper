@@ -1,5 +1,5 @@
 <ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
-    <Style src="project://database/Packages/com.llib.pixelsnapper/Editor/Window.uss?fileID=7433441132597879392&amp;guid=759c6356d447c0f48ab9301810811e43&amp;type=3#Window"/>
+    <Style src="project://database/Packages/com.llib.pixelsnapper/Editor/PixelSnapSettingsWindow.uss?fileID=7433441132597879392&amp;guid=759c6356d447c0f48ab9301810811e43&amp;type=3#PixelSnapSettingsWindow"/>
     <ui:IntegerField label="Pixels Per Unit" value="42" name="InputField_PPU" style="-unity-font-style: bold; -unity-text-align: middle-left; margin-left: 4px;"/>
     <ui:VisualElement name="Element_SnapKey" style="flex-grow: 0; flex-direction: row; flex-shrink: 0; margin-top: 5px;">
         <ui:Label text="Snap Key" name="Txt_Title" style="width: 117px; -unity-font-style: bold; -unity-text-align: middle-left; flex-direction: row; margin-left: 5px; padding-left: 0; flex-wrap: nowrap; align-items: stretch; flex-grow: 0; flex-shrink: 0;"/>

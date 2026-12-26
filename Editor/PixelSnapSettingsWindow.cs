@@ -4,10 +4,9 @@ using UnityEngine.UIElements;
 
 namespace LLib.Pixel
 {
-    public class PixelSnapSettingsWindow : EditorWindow
+    internal class PixelSnapSettingsWindow : EditorWindow
     {
-        [SerializeField]
-        private VisualTreeAsset m_VisualTreeAsset = default;
+        [SerializeField] private VisualTreeAsset m_VisualTreeAsset = default;
 
         private IntegerField _inputFieldPPU;
         private Label _txtState;
